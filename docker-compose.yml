@@ -1,0 +1,8 @@
+services:
+  raw-converter:
+    build: .
+    ports:
+      - "8080:8080"
+    volumes:
+      - ./backend/uploads:/app/backend/uploads
+      - ./backend/output:/app/backend/output

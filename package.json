@@ -1,0 +1,12 @@
+{
+  "name": "raw-converter-pro",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently \"npm run dev --workspace backend\" \"npm run dev --workspace frontend\"",
+    "start": "npm run start --workspace backend",
+    "install:all": "npm install --workspaces"
+  },
+  "workspaces": ["frontend", "backend"],
+  "devDependencies": {"concurrently": "^9.1.2"}
+}
